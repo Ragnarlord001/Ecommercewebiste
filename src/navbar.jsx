@@ -7,7 +7,12 @@ const Navbar = () => {
           <a className="navbar-brand fs-3" href="#">
             <img src="logo192.png" style={{ width: "40px" }} />
           </a>
-          <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <button
+            className="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
             <span className="navbar-toggler-icon"></span>
           </button>
           <div className="collapse navbar-collapse" id="navbarNav">
@@ -19,12 +24,17 @@ const Navbar = () => {
               </li>
               <li className="nav-item">
                 <a className="nav-link fs-5" href="#">
-                  Features
+                  Products
                 </a>
               </li>
               <li className="nav-item">
-                <a className="nav-link fs-5" href="#">
-                  Pricing
+                <a className="nav-link fs-5" href="">
+                  Contact
+                </a>
+              </li>
+              <li className="nav-item">
+                <a className="nav-link fs-5" href="">
+                  Colletion
                 </a>
               </li>
             </ul>
